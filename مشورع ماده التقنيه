@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>موقعي عن الأنمي</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #333;
+    }
+    .anime-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      height: 250px;
+      object-fit: cover;
+    }
+    footer {
+      text-align: center;
+      background-color: #333;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>موقعي عن الأنمي</h1>
+  </header>
+
+  <nav>
+    <a href="#">الرئيسية</a>
+    <a href="#">القائمة</a>
+    <a href="#">حول</a>
+    <a href="#">تواصل معنا</a>
+  </nav>
+
+  <main>
+    <h2>أفضل أنميات أحبها</h2>
+    <p>هذه مجموعة من الأنميات التي أستمتع بمشاهدتها:</p>
+
+    <div class="anime-list">
+      <div class="card">
+        <img src="https://via.placeholder.com/200x250?text=Naruto" alt="ناروتو">
+        <h3>ناروتو</h3>
+        <p>أنمي مغامرات عن النينجا ناروتو الذي يحلم أن يصبح هوكاجي.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200x250?text=One+Piece" alt="ون بيس">
+        <h3>ون بيس</h3>
+        <p>قصة القبطان لوفي في رحلته للعثور على كنز ون بيس.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200x250?text=Attack+on+Titan" alt="هجوم العمالقة">
+        <h3>هجوم العمالقة</h3>
+        <p>أنمي أكشن عن معركة البشر ضد العمالقة العملاقة.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/200x250?text=Demon+Slayer" alt="قاتل الشياطين">
+        <h3>قاتل الشياطين</h3>
+        <p>صبي شجاع يقاتل الشياطين لإنقاذ أخته من اللعنة.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 موقعي عن الأنمي - تصميم بسيط للمدرسة</p>
+  </footer>
+</body>
+</html>
